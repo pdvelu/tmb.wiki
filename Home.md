@@ -8,10 +8,10 @@ TCGA cancer types: LUAD, LUSC, SKCM, COAD, LGG, GBM\
 Coverage files available: Foundation - gene list only, MSKCC and UPENN - gene lists and .bed files\
 Question: Why did FoundationOne decide to remove pathogenic mutations (makes sense given bias) but then also KEEP synonymous mutations (to reflect general mutational process and bring numbers back up?)
 - [ ] **Pre-process data**
-    - [ ] TCGA WES data - filter for exonic, somatic, nonsynonymous mutations only
-    - [ ] TCGA WES data - filter for exonic, somatic, pathogenic mutations only
+    - [x] TCGA WES data - filter for exonic, somatic, nonsynonymous mutations only
+    - [x] TCGA WES data - filter for exonic, somatic, pathogenic mutations only
     - [ ] Cut both TCGA WES filtered data files to .bed files (MSKCC and UPENN)
-    - [ ] Cut both TCGA WES filtered data files to gene lists (FoundationOne, MSKCC, UPENN)
+    - [x] Cut both TCGA WES filtered data files to gene lists (FoundationOne, MSKCC, UPENN)
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
     - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
