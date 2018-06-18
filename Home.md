@@ -27,3 +27,34 @@ Welcome to the tmb wiki!
             - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
     - [ ] BMS Foundation samples (targeted, hybrid-capture)  - TBD
     - [ ] UW samples (targeted, amplicon) - TBD
+
+### CPD outcomes analysis 
+- [ ] Non-small cell lung cancer (NSCLC) and immunotherapy
+    - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
+    - [ ] Record PD-L1 IHC results
+    - [ ] Record CD3+ IHC results (if available)
+    - [ ] Collect longitudinal data on response (3 months, 6 months, 9 months, 12 months)
+        - [ ] Therapy
+        - [ ] Clinical assessment
+        - [ ] Radiology
+    - [ ] Create summary plots
+        - [ ] PD-L1 IHC, CD3+, and TMB correlation
+        - [ ] ROC curves to determine optimal cut-offs
+        - [ ] Survival curves with TMB stratification (low, indeterminate, high)
+- [ ] Melanoma and immunotherapy
+    - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
+    - [ ] Record PD-L1 IHC results (if available)
+    - [ ] Record CD3+ IHC results (if available)
+    - [ ] Collect longitudinal data on response (3 months, 6 months, 9 months, 12 months)
+        - [ ] Therapy
+        - [ ] Clinical assessment
+        - [ ] Radiology
+    - [ ] Create summary plots
+        - [ ] PD-L1 IHC, CD3+, and TMB correlation
+        - [ ] ROC curves to determine optimal cut-offs
+        - [ ] Survival curves with TMB stratification (low, indeterminate, high)
+- [ ] Colorectal carcinoma and MSI status
+    - [ ] Create list of patients tested on Solidv2 with colorectal carcinoma
+    - [ ] Record mismatch repair (MMR) IHC results
+    - [ ] Record microsatellite instability (MSI) results
+    - [ ] Create summary plots
