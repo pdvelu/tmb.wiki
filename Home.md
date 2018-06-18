@@ -15,7 +15,7 @@ Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when
     - [x] Cut both TCGA WES filtered data files to gene lists (FoundationOne, MSKCC, UPENN)
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous\
-            Note: Lower concordance of high outliers between panels with some tumor types; the WES estimate is higher than the targeted panel 
+            *Note: The WES estimate can be higher, the same, or lower than the targeted panel depending on tumor type; lower concordance of high outliers between panels with some tumor types*
     - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
     - [ ] Create summary plots
         - [ ] Scatter plots with line of fit from linear regression 
