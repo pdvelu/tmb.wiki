@@ -21,17 +21,21 @@ Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when
         - [x] Scatter plots with line of fit from linear regression 
         - [x] Linear regression model statistics .txt files
         - [x] Bland-Altman plot
-- [ ] **Targeted panels comparison**
-    - [ ] FOUNDATION vs MSKCC-IMPACT
-    - [ ] FOUNDATION vs UPENN
-    - [ ] MSKCC-IMPACT vs UPENN
-    - [ ] Create summary plots
-        - [ ] Scatter plots with line of fit from linear regression 
-        - [ ] Linear regression model statistics .txt files
-        - [ ] Bland-Altman plot
+- [x] **Targeted panels comparison**
+    - [x] FOUNDATION vs MSKCC-IMPACT
+    - [x] FOUNDATION vs UPENN
+    - [x] MSKCC-IMPACT vs UPENN
+        *Note: Very high concordance*
+    - [x] Create summary plots
+        - [x] Scatter plots with line of fit from linear regression 
+        - [x] Linear regression model statistics .txt files
+        - [x] Bland-Altman plot
 - [ ] **Examine outliers**
     - [ ] Same patients across panels? 
     - [ ] Highlight in scatter and Bland-Altman plots
+- [ ] **Look at population distributions for tumor types**
+    - [ ] Scatter plots
+    - [ ] Histograms, density plots
 
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
