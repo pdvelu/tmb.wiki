@@ -4,7 +4,8 @@ Welcome to the tmb wiki!
 
 ## List of Experiments
 ### TCGA analysis
-Cancer types: LUAD, LUSC, SKCM, COAD, LGG, GBM\
+TCGA cancer types: LUAD, LUSC, SKCM, COAD, LGG, GBM\
+Coverage files available: Foundation - gene list only, MSKCC and UPENN - gene lists and .bed files
 Question: Why did FoundationOne decide to remove pathogenic mutations (makes sense given bias) but then also KEEP synonymous mutations (to reflect general mutational process and bring numbers back up?)
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
