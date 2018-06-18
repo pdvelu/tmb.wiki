@@ -4,12 +4,11 @@ Welcome to the tmb wiki!
 
 ## List of Experiments
 ### TCGA analysis
-- [ ] List of experiments
-    - [ ] TCGA WES in silico analysis
-        - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
-        - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
-    - [ ] Targeted panels comparison
-    - [ ] Determine if outliers tend to be the same patients across panels and highlight in plots
+- [ ] TCGA WES in silico analysis
+    - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
+    - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
+- [ ] Targeted panels comparison
+- [ ] Determine if outliers tend to be the same patients across panels and highlight in plots
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
 - [ ] Main script: exonic, VAF > 5%, read depth > 200 counts
@@ -29,7 +28,7 @@ Welcome to the tmb wiki!
     - [ ] UW samples (targeted, amplicon) - TBD
 
 ### CPD outcomes analysis 
-- [ ] Non-small cell lung cancer (NSCLC) and immunotherapy
+- [ ] **Non-small cell lung cancer (NSCLC) and immunotherapy**
     - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
     - [ ] Record PD-L1 IHC results
     - [ ] Record CD3+ IHC results (if available)
@@ -41,7 +40,7 @@ Welcome to the tmb wiki!
         - [ ] PD-L1 IHC, CD3+, and TMB correlation
         - [ ] ROC curves to determine optimal cut-offs
         - [ ] Survival curves with TMB stratification (low, indeterminate, high)
-- [ ] Melanoma and immunotherapy
+- [ ] **Melanoma and immunotherapy**
     - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
     - [ ] Record PD-L1 IHC results (if available)
     - [ ] Record CD3+ IHC results (if available)
@@ -53,7 +52,7 @@ Welcome to the tmb wiki!
         - [ ] PD-L1 IHC, CD3+, and TMB correlation
         - [ ] ROC curves to determine optimal cut-offs
         - [ ] Survival curves with TMB stratification (low, indeterminate, high)
-- [ ] Colorectal carcinoma and MSI status
+- [ ] **Colorectal carcinoma and MSI status**
     - [ ] Create list of patients tested on Solidv2 with colorectal carcinoma
     - [ ] Record mismatch repair (MMR) IHC results
     - [ ] Record microsatellite instability (MSI) results
