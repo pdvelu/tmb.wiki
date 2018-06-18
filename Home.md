@@ -6,7 +6,7 @@ Welcome to the tmb wiki!
 ### TCGA analysis
 TCGA cancer types: LUAD, LUSC, SKCM, COAD, LGG, GBM\
 Coverage files available: Foundation - gene list only, MSKCC and UPENN - gene lists and .bed files\
-Question: Why did FoundationOne decide to remove pathogenic mutations (makes sense given bias) but then also KEEP synonymous mutations (to reflect general mutational process and bring numbers back up?)
+Question: Why did FoundationOne decide to remove pathogenic mutations (makes sense given bias) but then also KEEP synonymous mutations (to reflect general mutational process and bring numbers back up?)\
 Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when plotting against WES since TMB = 0. What to do with these?
 - [x] **Pre-process data**
     - [x] TCGA WES data - filter for exonic, somatic, nonsynonymous mutations only
@@ -15,6 +15,7 @@ Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when
     - [x] Cut both TCGA WES filtered data files to gene lists (FoundationOne, MSKCC, UPENN)
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
+            Lower concordance of high outliers between panels with some tumor types; the WES estimate is higher than the targeted panel\ 
     - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
     - [ ] Create summary plots
         - [ ] Scatter plots with line of fit from linear regression 
