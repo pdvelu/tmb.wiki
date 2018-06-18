@@ -4,7 +4,7 @@ Welcome to the tmb wiki!
 
 ## List of Experiments
 ### TCGA analysis
-Cancer types: LUAD, SKCM, COAD, LGG, GBM
+Cancer types: LUAD, LUSC, SKCM, COAD, LGG, GBM
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
     - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
