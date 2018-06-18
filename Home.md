@@ -7,10 +7,22 @@ Welcome to the tmb wiki!
 - [ ] **TCGA WES in silico analysis**
     - [ ] Targeted panels exonic, somatic, nonsynonymous vs. TCGA WES exonic, somatic, nonsynonymous
     - [ ] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
+    - [ ] Create summary plots
+        - [ ] Scatter plots with line of fit from linear regression 
+        - [ ] Linear regression model statistics .txt files
+        - [ ] Bland-Altman plot
 - [ ] **Targeted panels comparison**
-- [ ] **Determine if outliers are the same patients**
+    - [ ] FOUNDATION vs MSKCC-IMPACT
+    - [ ] FOUNDATION vs UPENN
+    - [ ] MSKCC-IMPACT vs UPENN
+    - [ ] Create summary plots
+        - [ ] Scatter plots with line of fit from linear regression 
+        - [ ] Linear regression model statistics .txt files
+        - [ ] Bland-Altman plot
+- [ ] **Examine outliers**
     - [ ] Same patients across panels? 
-    - [ ] Highlight in plots
+    - [ ] Highlight in scatter and Bland-Altman plots
+
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
 - [ ] **Main script: VAF > 5%, read depth > 200 counts**
