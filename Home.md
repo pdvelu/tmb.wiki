@@ -30,12 +30,12 @@ Welcome to the tmb wiki!
         - [x] Scatter plots with line of fit from linear regression 
         - [x] Linear regression model statistics .txt files
         - [x] Bland-Altman plot
-- [ ] **Examine outliers**
-    - [ ] Same patients across panels? 
-    - [ ] Highlight in scatter and Bland-Altman plots
+- [x] **Examine outliers**
+    - [x] Same patients across panels? 
+    - [x] Highlight in scatter and Bland-Altman plots
 - [ ] **Look at population distributions for tumor types**
-    - [ ] Scatter plots
-    - [ ] Histograms, density plots
+    - [x] Scatter plots
+    - [x] Histograms, density plots
 
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
