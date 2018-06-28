@@ -49,10 +49,10 @@ Welcome to the tmb wiki!
         - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
 - [ ] **Platform comparisons using same samples**
     - [ ] Tempus (WES, hybrid-capture)
-            - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
-            - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
-            - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
-            - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
+        - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
+        - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
+        - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
+        - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
     - [ ] BMS Foundation samples (targeted, hybrid-capture)  - TBD
     - [ ] UW samples (targeted, amplicon) - TBD
 
