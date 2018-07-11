@@ -39,13 +39,13 @@ Welcome to the tmb wiki!
 
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
-- [ ] **Main script: VAF > 5%, read depth > 200 counts**
+- [ ] **Main script: VAF > 5%, read depth > 200 counts if 4% < VAF < 5%**
     - [ ] Algorithm variations on germline variant removal
-        - [ ] FATHMM + mutation somatic status vs mutation somatic status only             
-        - [ ] Use NOMAD instead of EXAC
-        - [ ] Multivariate filter (Variant database population minor allele frequency >0.1% and VAF between 35-60% to call germline, >1% germline automatically vs just population minor allele frequency > 0.1%)
+        - [x] FATHMM + mutation somatic status vs mutation somatic status only             
+        - [ ] Use gnomAD instead of EXAC
+        - [x] Multivariate filter (Variant database population minor allele frequency >0.1% and VAF between 35-60% to call germline, >1% germline automatically vs just population minor allele frequency > 0.1%)
     - [ ] Algorithm variations on genomic regions interrogated    
-        - [ ] Include intronic and intergenic regions already present in .bed file
+        - [x] Include intronic and intergenic regions already present in .bed file
         - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
 - [ ] **Platform comparisons using same samples**
     - [ ] Tempus (WES, hybrid-capture)
