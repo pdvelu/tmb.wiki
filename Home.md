@@ -6,8 +6,7 @@ Welcome to the tmb wiki!
 ### TCGA analysis
 **TCGA cancer types:** LUAD, LUSC, SKCM, COAD, LGG, GBM\
 **Coverage files available:** Foundation - gene list only, MSKCC and UPENN - gene lists and .bed files\
-*Question: Why did FoundationOne decide to remove pathogenic mutations (makes sense given bias) but then also KEEP synonymous mutations (to reflect general mutational process and bring numbers back up?)*\
-*Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when plotting against WES since TMB = 0. What to do with these?*
+*Note: Many cases (in LGG up to 100 though most around 30-50) are eliminated when plotting against WES since TMB = 0.
 - [x] **Pre-process data**
     - [x] TCGA WES data - filter for exonic, somatic, nonsynonymous mutations only
     - [x] TCGA WES data - filter for exonic, somatic, pathogenic mutations only
@@ -60,19 +59,19 @@ Welcome to the tmb wiki!
     - [ ] BMS Foundation samples (targeted, hybrid-capture)  - TBD
     - [ ] UW samples (targeted, amplicon) - TBD
 
-### CPD outcomes analysis 
-- [ ] **Non-small cell lung cancer (NSCLC) and immunotherapy**
-    - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
-    - [ ] Record PD-L1 IHC results
+### CPD outcomes analysis (Paul Hess)
+- [x] **Non-small cell lung cancer (NSCLC) and immunotherapy**
+    - [x] Create list of patients tested on Solidv2 and placed on immunotherapy
+    - [x] Record PD-L1 IHC results
     - [ ] Record CD3+ IHC results (if available)
-    - [ ] Collect longitudinal data on response (3 months, 6 months, 9 months, 12 months)
-        - [ ] Therapy
-        - [ ] Clinical assessment
-        - [ ] Radiology
-    - [ ] Create summary plots
-        - [ ] PD-L1 IHC, CD3+, and TMB correlation
+    - [x] Collect longitudinal data on response (3 months, 6 months, 9 months, 12 months)
+        - [x] Therapy
+        - [x] Clinical assessment
+        - [x] Radiology
+    - [x] Create summary plots
+        - [x] PD-L1 IHC, CD3+, and TMB correlation
         - [ ] ROC curves to determine optimal cut-offs
-        - [ ] Survival curves with TMB stratification (low, indeterminate, high)
+        - [x] Survival curves with TMB stratification (low, indeterminate, high)
 - [ ] **Melanoma and immunotherapy**
     - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
     - [ ] Record PD-L1 IHC results (if available)
