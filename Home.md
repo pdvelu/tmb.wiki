@@ -48,14 +48,16 @@ Welcome to the tmb wiki!
     - [ ] Algorithm variations on genomic regions interrogated    
         - [x] Include intronic and intergenic regions already present in .bed file
         - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
-- [ ] **Platform comparisons using same samples**
-    - [ ] Tempus (WES, hybrid-capture)
-        - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
-        - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
-        - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
-        - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
-    - [ ] BMS Foundation samples (targeted, hybrid-capture)  - TBD
-    - [ ] UW samples (targeted, amplicon) - TBD
+- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture) (Ashkan Bigdeli) **
+    - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
+    - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
+    - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
+    - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
+- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**  - 
+        - [ ] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
+        - [ ] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
+        - [ ] Send to Genocity (Amanda Oran)
+- [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
 - [x] **Non-small cell lung cancer (NSCLC) and immunotherapy** (Paul Hess)
