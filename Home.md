@@ -36,7 +36,7 @@ Welcome to the tmb wiki!
 - [x] **Explore error due to various variables (Derek Oldridge)**
     - [x] Poisson/Binomial subsampling estimate of error vs empirical error
     - [x] R code for 95% confidence intervals for TMB values on targeted panels
-    - [] Account for overdispersion
+    - [ ] Account for overdispersion
 
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
@@ -48,7 +48,7 @@ Welcome to the tmb wiki!
     - [ ] Algorithm variations on genomic regions interrogated    
         - [x] Include intronic and intergenic regions already present in .bed file
         - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
-- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture) (Ashkan Bigdeli) **
+- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture) (Ashkan Bigdeli)**
     - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
     - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
     - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
