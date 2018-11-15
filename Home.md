@@ -59,6 +59,9 @@ Welcome to the tmb wiki!
     - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
     - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
     - [x] Send to Genocity (Amanda Oran)
+    - [ ] Discuss WES pipeline with Genocity bioinformatics team
+    - [ ] Process WES data through our pipeline for Solid V2
+    - [ ] Compare Solid V2 results to WES results and WES results clipped to Solid V2 .bed file
 - [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
