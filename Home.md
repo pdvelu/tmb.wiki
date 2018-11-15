@@ -33,9 +33,13 @@ Welcome to the tmb wiki!
 - [x] **Examine outliers**
     - [x] Same patients across panels? 
     - [x] Highlight in scatter and Bland-Altman plots
-- [ ] **Look at population distributions for tumor types**
+- [x] **Look at population distributions for tumor types**
     - [x] Scatter plots
     - [x] Histograms, density plots
+- [x] **Explore error due to various variables (Derek Oldridge)**
+    - [x] Poisson/Binomial subsampling estimate of error vs empirical error
+    - [x] R code for 95% confidence intervals for TMB values on targeted panels
+    - [] Account for overdispersion
 
 
 ### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
