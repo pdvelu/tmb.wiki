@@ -15,8 +15,7 @@ Welcome to the tmb wiki!
             *Note: The WES estimate can be higher, the same, or lower than the targeted panel depending on tumor type; lower concordance of high outliers between panels with some tumor types*
     - [x] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
     - [x] Create summary plots
-        - [x] Scatter plots with line of fit from linear regression 
-        - [x] Linear regression model statistics .txt files
+        - [x] Scatter plots with linear regression line of best fit, save model stats as .txt 
         - [x] Bland-Altman plot
 - [x] **Targeted panels comparison**
     - [x] FOUNDATION vs MSKCC-IMPACT
@@ -24,15 +23,13 @@ Welcome to the tmb wiki!
     - [x] MSKCC-IMPACT vs UPENN
         *Note: Very high concordance*
     - [x] Create summary plots
-        - [x] Scatter plots with line of fit from linear regression 
-        - [x] Linear regression model statistics .txt files
+        - [x] Scatter plots with linear regression line of best fit, save model stats as .txt 
         - [x] Bland-Altman plot
 - [x] **Examine outliers**
     - [x] Same patients across panels? 
     - [x] Highlight in scatter and Bland-Altman plots
 - [x] **Look at population distributions for tumor types**
-    - [x] Scatter plots
-    - [x] Histograms, density plots
+    - [x] Scatter plots, histograms, density plots
 - [x] **Explore error due to various variables (Derek Oldridge)**
     - [x] Poisson/Binomial subsampling estimate of error vs empirical error
     - [x] R code for 95% confidence intervals for TMB values on targeted panels
