@@ -48,29 +48,31 @@ Welcome to the tmb wiki!
     - [ ] Algorithm variations on genomic regions interrogated    
         - [x] Include intronic and intergenic regions already present in .bed file
         - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
-- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture) (Ashkan Bigdeli)**
-    - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T)
-    - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD)
-    - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
+- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture)**
+    - [x] Obtain WES from Nathanson lab and discuss with Brad about their pipeline (Ashkan Bigdeli)
+    - [x] Process WES data through our pipeline for Solid V2 (Ashkan Bigdeli)
+    - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T) 
+    - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD) 
+    - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD 
     - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
 - [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**  - 
-    - [ ] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
-    - [ ] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
-    - [ ] Send to Genocity (Amanda Oran)
+    - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
+    - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
+    - [x] Send to Genocity (Amanda Oran)
 - [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
 - [x] **Non-small cell lung cancer (NSCLC) and immunotherapy** (Paul Hess)
     - [x] Create list of patients tested on Solidv2 and placed on immunotherapy
     - [x] Record PD-L1 IHC results
-    - [ ] Record CD3+ IHC results (if available)
+    - [x] Record CD3+ IHC results (if available)
     - [x] Collect longitudinal data on response (3 months, 6 months, 9 months, 12 months)
         - [x] Therapy
         - [x] Clinical assessment
         - [x] Radiology
     - [x] Create summary plots
         - [x] PD-L1 IHC, CD3+, and TMB correlation
-        - [ ] ROC curves to determine optimal cut-offs
+        - [x] ROC curves to determine optimal cut-offs
         - [x] Survival curves with TMB stratification (low, indeterminate, high)
 - [ ] **Melanoma and immunotherapy**
     - [ ] Create list of patients tested on Solidv2 and placed on immunotherapy
