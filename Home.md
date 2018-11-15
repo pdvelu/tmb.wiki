@@ -54,9 +54,9 @@ Welcome to the tmb wiki!
     - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD
     - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
 - [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**  - 
-        - [ ] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
-        - [ ] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
-        - [ ] Send to Genocity (Amanda Oran)
+    - [ ] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
+    - [ ] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
+    - [ ] Send to Genocity (Amanda Oran)
 - [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
