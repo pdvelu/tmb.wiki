@@ -59,8 +59,8 @@ Welcome to the tmb wiki!
     - [ ] BMS Foundation samples (targeted, hybrid-capture)  - TBD
     - [ ] UW samples (targeted, amplicon) - TBD
 
-### CPD outcomes analysis (Paul Hess)
-- [x] **Non-small cell lung cancer (NSCLC) and immunotherapy**
+### CPD outcomes analysis 
+- [x] **Non-small cell lung cancer (NSCLC) and immunotherapy** (Paul Hess)
     - [x] Create list of patients tested on Solidv2 and placed on immunotherapy
     - [x] Record PD-L1 IHC results
     - [ ] Record CD3+ IHC results (if available)
