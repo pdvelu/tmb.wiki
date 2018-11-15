@@ -1,7 +1,5 @@
 Welcome to the tmb wiki!
 
-## Introduction
-
 ## List of Experiments
 ### TCGA analysis
 **TCGA cancer types:** LUAD, LUSC, SKCM, COAD, LGG, GBM\
