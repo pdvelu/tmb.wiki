@@ -40,7 +40,7 @@ Welcome to the tmb wiki!
 - [ ] **Main script: VAF > 5%, read depth > 200 counts if 4% < VAF < 5%**
     - [ ] Algorithm variations on germline variant removal
         - [x] FATHMM + mutation somatic status vs mutation somatic status only             
-        - [ ] Use gnomAD instead of EXAC
+        - [ ] Use gnomAD instead of EXAC and dbSNP
         - [x] Multivariate filter (Variant database population minor allele frequency >0.1% and VAF between 35-60% to call germline, >1% germline automatically vs just population minor allele frequency > 0.1%)
     - [ ] Algorithm variations on genomic regions interrogated    
         - [x] Include intronic and intergenic regions already present in .bed file
@@ -55,10 +55,11 @@ Welcome to the tmb wiki!
 - [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**  - 
     - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
     - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
-    - [x] Send to Genocity (Amanda Oran)
+    - [x] Send to Genocity (Amanda Oran and Carmela Paolillo)
     - [ ] Discuss WES pipeline with Genocity bioinformatics team
     - [ ] Process WES data through our pipeline for Solid V2
-    - [ ] Compare Solid V2 results to WES results and WES results clipped to Solid V2 .bed file
+    - [ ] Compare Solid V2 results to TMB value from Genocity
+    - [ ] Compare Solid V2 results to WES from Genocity clipped to Solid V2 .bed file
 - [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
