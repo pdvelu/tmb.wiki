@@ -52,7 +52,7 @@ Welcome to the tmb wiki!
     - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD) 
     - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD 
     - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
-- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**  - 
+- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**   
     - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
     - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
     - [x] Send to Genocity (Amanda Oran and Carmela Paolillo)
@@ -60,6 +60,12 @@ Welcome to the tmb wiki!
     - [ ] Process WES data through our pipeline for Solid V2
     - [ ] Compare Solid V2 results to TMB value from Genocity
     - [ ] Compare Solid V2 results to WES from Genocity clipped to Solid V2 .bed file
+- [ ] **Validation set of n=55 samples** 
+    - [ ] Number mutations on CPD report
+    - [ ] TMB from approximation of Foundation method
+    - [ ] TMB from gnomAD filtering, removal of synonymous variants
+    - [ ] TMB from gnomAD filtering, inclusion of synonymous variants, and removal of pathogenic (COSMIC)
+    - [ ] TMB from Genocity WES
 - [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
