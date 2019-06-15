@@ -4,11 +4,11 @@ Welcome to the tmb wiki!
 
 ### CPD in vitro analysis (Solidv2 cases, Genocity orthogonal, Tempus orthogonal)
 - [ ] **Genocity platform comparison (WES, hybrid-capture)**
-    - [ ] Send 60 representative samples to Genocity 
+    - [x] Send 60 representative samples to Genocity 
         - [x] Balance for sample type (FNA, PET), tumor content, tumor type (Jason Rosenbaum, Robyn Sussman, Priya Velu)             
         - [x] Ensure enough sample remaining, coordinate with legal (Robyn Sussman)
         - [x] Retrieve, organize, and send (Amanda Oran, Carmela Paolillo)
-    - [ ] Preliminary analysis of data and algorithm adjustment (Priya Velu)
+    - [x] Preliminary analysis of data and algorithm adjustment (Priya Velu)
         - [x] Initial comparison of Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
         - [x] Adjust algorithm to use gnomAD instead of dbSNP and ExAC for germline variant removal
         - [x] Adjust algorithm to use CPD knowledge database to exclude artifacts and benign variants
@@ -18,6 +18,7 @@ Welcome to the tmb wiki!
         - [x] Run through CPD WES pipeline and generate stats (Chase Rushton and Ashkan Bigdeli)
         - [x] Exploratory analysis (Derek Oldridge)
         - [x] Calculate WES TMB using CPD TMB algorithm (Chase Rushton and Priya Velu)  
+        - [ ] Slice WES data to Solidv2 bed, calculate TMB, and compare to Solidv2 TMB
 - [ ] **Tempus platform comparison (WES, hybrid-capture)**
     - [ ] Procure sample list
        - [x] Tempus case lists for lung and colon (Derek Oldridge and Andrew Rech)
