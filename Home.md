@@ -5,26 +5,26 @@ Welcome to the tmb wiki!
 ### CPD in vitro analysis (Solidv2 cases, Genocity orthogonal, Tempus orthogonal)
 - [ ] **Genocity platform comparison (WES, hybrid-capture)**
     - [x] Send 60 representative samples to Genocity 
-        - [x] Balance for sample type (FNA, PET), tumor content, tumor type (Jason Rosenbaum, Robyn Sussman, Priya Velu)             
-        - [x] Ensure enough sample remaining, coordinate with legal (Robyn Sussman)
-        - [x] Retrieve, organize, and send (Amanda Oran, Carmela Paolillo)
-    - [x] Preliminary analysis of data and algorithm adjustment (Priya Velu)
+        - [x] Balance for sample type (FNA, PET), tumor content, tumor type (_Jason Rosenbaum, Robyn Sussman, Priya Velu_)             
+        - [x] Ensure enough sample remaining, coordinate with legal (_Robyn Sussman_)
+        - [x] Retrieve, organize, and send (_Amanda Oran, Carmela Paolillo_)
+    - [x] Preliminary analysis of data and algorithm adjustment (_Priya Velu_)
         - [x] Initial comparison of Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
         - [x] Adjust algorithm to use gnomAD instead of dbSNP and ExAC for germline variant removal
         - [x] Adjust algorithm to use CPD knowledge database to exclude artifacts and benign variants
         - [x] Adjust algorithm to account for degradation (<20%) and duplication (<90%)
-        - [x] Compare Genocity WES iTMB to TMB calculated using updated algorithm on Solidv2 data (Priya Velu)
+        - [x] Compare Genocity WES iTMB to TMB calculated using updated algorithm on Solidv2 data 
     - [ ] Reprocessing of .fastq files on CPD WES pipeline 
-        - [x] Run through CPD WES pipeline and generate stats (Chase Rushton and Ashkan Bigdeli)
-        - [x] Exploratory analysis (Derek Oldridge)
-        - [x] Calculate WES TMB using CPD TMB algorithm (Chase Rushton and Priya Velu)  
+        - [x] Run through CPD WES pipeline and generate stats (_Chase Rushton and Ashkan Bigdeli_)
+        - [x] Exploratory analysis (_Derek Oldridge_)
+        - [x] Calculate WES TMB using CPD TMB algorithm (_Chase Rushton and Priya Velu_)  
         - [ ] Slice WES data to Solidv2 bed, calculate TMB, and compare to Solidv2 TMB
 - [ ] **Tempus platform comparison (WES, hybrid-capture)**
     - [ ] Procure sample list
-       - [x] Tempus case lists for lung and colon (Derek Oldridge and Andrew Rech)
-       - [x] Find overlapping samples with CPD (Priya Velu)
-       - [x] Run overlapping Solidv1 samples on Solidv2 (Amanda Oran, Carmela Paolillo)
-       - [x] Request Tempus blocks on CPD samples with different block for SolidV2 run (Priya Velu) 
+       - [x] Tempus case lists for lung and colon (_Derek Oldridge and Andrew Rech_)
+       - [x] Find overlapping samples with CPD (_Priya Velu_)
+       - [x] Run overlapping Solidv1 samples on Solidv2 (_Amanda Oran, Carmela Paolillo_)
+       - [x] Request Tempus blocks on CPD samples with different block for SolidV2 run (_Priya Velu_) 
     - [ ] Preliminary analysis of data using same algorithm in Genocity analysis 
        - [ ] Compare Tempus WES TMB to TMB calculated on Solidv2 TMB
        - [ ] Explore discrepancies 
