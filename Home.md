@@ -4,33 +4,29 @@ Welcome to the tmb wiki!
 
 ### CPD in vitro analysis (Solidv2 cases, Genocity orthogonal, Tempus orthogonal)
 - [ ] **Genocity platform comparison (WES, hybrid-capture)**
-    - [ ] Send representative samples to Genocity 
+    - [ ] Send 60 representative samples to Genocity 
         - [x] Balance for sample type (FNA, PET), tumor content, tumor type (Jason Rosenbaum, Robyn Sussman, Priya Velu)             
+        - [x] Ensure enough sample remaining, coordinate with legal (Robyn Sussman)
         - [x] Retrieve, organize, and send (Amanda Oran, Carmela Paolillo)
     - [ ] Preliminary analysis of data and algorithm adjustment (Priya Velu)
         - [x] Compare Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
         - [x] Adjust algorithm to use gnomAD instead of dbSNP and ExAC for germline variant removal
         - [x] Adjust algorithm to use CPD knowledge database to exclude artifacts and benign variants
         - [x] Adjust algorithm to account for degradation (<20%) and duplication (<90%)
-    - [ ] Reprocessing of .fastq files on CPD Solidv2 pipeline (Chase Rushton and Ashkan Bigdeli) 
-        - [x] 
-        - [x] 
+    - [ ] Reprocessing of .fastq files on CPD WES pipeline 
+        - [x] Run through CPD WES pipeline and generate stats (Chase Rushton and Ashkan Bigdeli)
+        - [x] Exploratory analysis (Derek Oldridge)
+        - [x] Calculate WES TMB using CPD TMB algorithm (Chase Rushton and Priya Velu)  
 - [ ] **Tempus platform comparison (WES, hybrid-capture)**
     - [ ] Procure sample list
        - [x] Tempus case lists for lung and colon (Derek Oldridge and Andrew Rech)
        - [x] Find overlapping samples with CPD (Priya Velu)
        - [x] Run overlapping Solidv1 samples on Solidv2 (Amanda Oran, Carmela Paolillo)
-       - [x] Request Tempus blocks on CPD samples with different block for SolidV2 run (Priya) 
-    - [ ] Preliminary analysis of data using same algorithm in Genocity analysis (?) 
+       - [x] Request Tempus blocks on CPD samples with different block for SolidV2 run (Priya Velu) 
+    - [ ] Preliminary analysis of data using same algorithm in Genocity analysis 
        - [ ] Compare Tempus WES TMB to TMB calculated on Solidv2 TMB
-- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**   
-    - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
-    - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
-    - [x] Send to Genocity (Amanda Oran and Carmela Paolillo)
-    - [ ] Discuss WES pipeline with Genocity bioinformatics team
-    - [ ] Process WES data through our pipeline for Solid V2
-    - [ ] Compare Solid V2 results to TMB value from Genocity
-    - [ ] Compare Solid V2 results to WES from Genocity clipped to Solid V2 .bed file
+       - [ ] Explore discrepancies 
+
 
 
 ### TCGA analysis
