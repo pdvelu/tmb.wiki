@@ -91,3 +91,16 @@ Welcome to the tmb wiki!
     - [ ] Record mismatch repair (MMR) IHC results
     - [ ] Record microsatellite instability (MSI) results
     - [ ] Create summary plots
+
+## List of Work-Flow Items
+- [ ] **Regulatory**
+    - [ ] Validation document
+    - [ ] Standard Operating Procedure (SOP)
+    - [ ] Create training checklist and educate clinical staff
+       - [ ] Test availability
+       - [ ] Specimen requirements
+       - [ ] Result interpretation
+- [ ] **Assay Launch**
+    - [ ] Report template 
+    - [ ] Update lab test directories and lab website
+    - [ ] Letter to Clinicians
