@@ -9,10 +9,11 @@ Welcome to the tmb wiki!
         - [x] Ensure enough sample remaining, coordinate with legal (Robyn Sussman)
         - [x] Retrieve, organize, and send (Amanda Oran, Carmela Paolillo)
     - [ ] Preliminary analysis of data and algorithm adjustment (Priya Velu)
-        - [x] Compare Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
+        - [x] Initial comparison of Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
         - [x] Adjust algorithm to use gnomAD instead of dbSNP and ExAC for germline variant removal
         - [x] Adjust algorithm to use CPD knowledge database to exclude artifacts and benign variants
         - [x] Adjust algorithm to account for degradation (<20%) and duplication (<90%)
+        - [x] Compare Genocity WES iTMB to TMB calculated using updated algorithm on Solidv2 data (Priya Velu)
     - [ ] Reprocessing of .fastq files on CPD WES pipeline 
         - [x] Run through CPD WES pipeline and generate stats (Chase Rushton and Ashkan Bigdeli)
         - [x] Exploratory analysis (Derek Oldridge)
@@ -43,16 +44,12 @@ Welcome to the tmb wiki!
             *Note: The WES estimate can be higher, the same, or lower than the targeted panel depending on tumor type; lower concordance of high outliers between panels with some tumor types*
     - [x] Targeted panels exonic, somatic, nonpathogenic vs. TCGA WES exonic, somatic, nonsynonymous
     - [x] Create summary plots
-        - [x] Scatter plots with linear regression line of best fit, save model stats as .txt 
-        - [x] Bland-Altman plot
 - [x] **Targeted panels comparison**
     - [x] FOUNDATION vs MSKCC-IMPACT
     - [x] FOUNDATION vs UPENN
     - [x] MSKCC-IMPACT vs UPENN
         *Note: Very high concordance*
     - [x] Create summary plots
-        - [x] Scatter plots with linear regression line of best fit, save model stats as .txt 
-        - [x] Bland-Altman plot
 - [x] **Examine outliers**
     - [x] Same patients across panels? 
     - [x] Highlight in scatter and Bland-Altman plots
