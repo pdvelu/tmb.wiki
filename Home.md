@@ -1,6 +1,38 @@
 Welcome to the tmb wiki!
 
 ## List of Experiments
+
+### CPD in vitro analysis (Solidv2 cases, Genocity orthogonal, Tempus orthogonal)
+- [ ] **Genocity platform comparison (WES, hybrid-capture)**
+    - [ ] Send representative samples to Genocity 
+        - [x] Balance for sample type (FNA, PET), tumor content, tumor type (Jason Rosenbaum, Robyn Sussman, Priya Velu)             
+        - [x] Retrieve, organize, and send (Amanda Oran, Carmela Paolillo)
+    - [ ] Preliminary analysis of data and algorithm adjustment (Priya Velu)
+        - [x] Compare Genocity WES iTMB/cTMB to TMB calculated on Solidv2 data
+        - [x] Adjust algorithm to use gnomAD instead of dbSNP and ExAC for germline variant removal
+        - [x] Adjust algorithm to use CPD knowledge database to exclude artifacts and benign variants
+        - [x] Adjust algorithm to account for degradation (<20%) and duplication (<90%)
+    - [ ] Reprocessing of .fastq files on CPD Solidv2 pipeline (Chase Rushton and Ashkan Bigdeli) 
+        - [x] 
+        - [x] 
+- [ ] **Tempus platform comparison (WES, hybrid-capture)**
+    - [ ] Procure sample list
+       - [x] Tempus case lists for lung and colon (Derek Oldridge and Andrew Rech)
+       - [x] Find overlapping samples with CPD (Priya Velu)
+       - [x] Run overlapping Solidv1 samples on Solidv2 (Amanda Oran, Carmela Paolillo)
+       - [x] Request Tempus blocks on CPD samples with different block for SolidV2 run (Priya) 
+    - [ ] Preliminary analysis of data using same algorithm in Genocity analysis (?) 
+       - [ ] Compare Tempus WES TMB to TMB calculated on Solidv2 TMB
+- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**   
+    - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
+    - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
+    - [x] Send to Genocity (Amanda Oran and Carmela Paolillo)
+    - [ ] Discuss WES pipeline with Genocity bioinformatics team
+    - [ ] Process WES data through our pipeline for Solid V2
+    - [ ] Compare Solid V2 results to TMB value from Genocity
+    - [ ] Compare Solid V2 results to WES from Genocity clipped to Solid V2 .bed file
+
+
 ### TCGA analysis
 **TCGA cancer types:** LUAD, LUSC, SKCM, COAD, LGG, GBM\
 **Coverage files available:** Foundation - gene list only, MSKCC and UPENN - gene lists and .bed files\
@@ -34,39 +66,6 @@ Welcome to the tmb wiki!
     - [x] Poisson/Binomial subsampling estimate of error vs empirical error
     - [x] R code for 95% confidence intervals for TMB values on targeted panels
     - [ ] Account for overdispersion
-
-
-### CPD in vitro analysis (Solidv2 cases, Tempus melanoma cases run on Solidv2)
-- [ ] **Main script: VAF > 5%, read depth > 200 counts if 4% < VAF < 5%**
-    - [ ] Algorithm variations on germline variant removal
-        - [x] FATHMM + mutation somatic status vs mutation somatic status only             
-        - [ ] Use gnomAD instead of EXAC and dbSNP
-        - [x] Multivariate filter (Variant database population minor allele frequency >0.1% and VAF between 35-60% to call germline, >1% germline automatically vs just population minor allele frequency > 0.1%)
-    - [ ] Algorithm variations on genomic regions interrogated    
-        - [x] Include intronic and intergenic regions already present in .bed file
-        - [ ] Use off-target regions not in .bed file (will require .bam file level analysis)
-- [ ] **Tempus platform comparison using same samples (WES, hybrid-capture)**
-    - [x] Obtain WES from Nathanson lab and discuss with Brad about their pipeline (Ashkan Bigdeli)
-    - [x] Process WES data through our pipeline for Solid V2 (Ashkan Bigdeli)
-    - [ ] Solidv2 vs. Tempus WES TMB calculated by Tempus bioinformatics pipeline (Tempus WES TMB-T) 
-    - [ ] Solidv2 vs. Tempus WES TMB calculated by CPD bioinformatics pipeline (Tempus WES TMB-CPD) 
-    - [ ] Tempus WES TMB-T vs. Tempus WES TMB-CPD 
-    - [ ] Solidv2 vs. Tempus WES clipped to our .bed file 
-- [ ] **Genocity platform comparison using same samples (WES, hybrid capture)**   
-    - [x] Select ~60 cases run on Solid Tumor V2 for WES (Jason Rosenbaum) 
-    - [x] Find cases and determine if usable, coordinate with legal (Robyn Sussman)
-    - [x] Send to Genocity (Amanda Oran and Carmela Paolillo)
-    - [ ] Discuss WES pipeline with Genocity bioinformatics team
-    - [ ] Process WES data through our pipeline for Solid V2
-    - [ ] Compare Solid V2 results to TMB value from Genocity
-    - [ ] Compare Solid V2 results to WES from Genocity clipped to Solid V2 .bed file
-- [ ] **Validation set of n=55 samples** 
-    - [ ] Number mutations on CPD report
-    - [ ] TMB from approximation of Foundation method
-    - [ ] TMB from gnomAD filtering, removal of synonymous variants
-    - [ ] TMB from gnomAD filtering, inclusion of synonymous variants, and removal of pathogenic (COSMIC)
-    - [ ] TMB from Genocity WES
-- [ ] **UW samples (targeted, amplicon) - TBD**
 
 ### CPD outcomes analysis 
 - [x] **Non-small cell lung cancer (NSCLC) and immunotherapy** (Paul Hess)
